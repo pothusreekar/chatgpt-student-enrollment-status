@@ -6,7 +6,8 @@ An AI-powered workflow built in **Make.com** that automatically captures student
 1. **Trigger (`Google Sheets - Watch New Rows`):** Detects new student enrollment entries submitted through Google Forms (`Timestamp`, `Name`, `Age`, `Email`).
 2. **AI Processing (`OpenAI - Simple text prompt`):** Generates a personalized student enrollment confirmation/status message.
 3. **Action (`Gmail - Send an email`):** Automatically sends the email to the student's inbox.
-![Uploading image.png…]()
+<img width="1457" height="581" alt="image" src="https://github.com/user-attachments/assets/b606446d-75d7-4840-9da1-fdac6cf7c7a7" />
+
 
 ## Files Included
 - `blueprint.json` — Exported Make scenario blueprint (ready to import).
